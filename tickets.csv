@@ -1,0 +1,11 @@
+assunto,descricao,email_solicitante,prioridade,impacto,modo,categoria,subcategoria,item
+Preciso de um Notebook,Computador atual queimou a fonte,niltonrdonascimento@gmail.com,High,Alto,Web Form,Hardware Desafio,Computadores,Solicitar Notebook
+Toner acabou,Impressora do RH está sem tinta,niltonrdonascimento@gmail.com,Medium,Baixo,E-Mail,Impressão Desafio,Impressoras,Troca de Toner
+Instalação do Excel,Preciso para planilhas financeiras,niltonrdonascimento@gmail.com,Low,Médio,Phone Call,Software Desafio,Pacote Office,Instalar Excel
+Wifi caindo muito,Sala de reuniões sem sinal,niltonrdonascimento@gmail.com,High,Médio,Web Form,Rede Desafio,Conectividade,Lentidão Wifi
+Não consigo logar na VPN,Erro de credenciais inválidas,niltonrdonascimento@gmail.com,High,Alto,Web Form,Acessos Desafio,VPN,Reset de Senha
+Teclado com defeito,Teclas travando na estação 4,niltonrdonascimento@gmail.com,Medium,Baixo,Web Form,Hardware Desafio,Computadores,Solicitar Notebook
+Papel preso na impressora,Impressora do financeiro atolada,niltonrdonascimento@gmail.com,Low,Baixo,Phone Call,Impressão Desafio,Impressoras,Troca de Toner
+Erro ao abrir Excel,Mensagem de erro na licença,niltonrdonascimento@gmail.com,High,Alto,E-Mail,Software Desafio,Pacote Office,Instalar Excel
+Internet lenta no celular,Wifi não conecta no mobile,niltonrdonascimento@gmail.com,Low,Baixo,Web Form,Rede Desafio,Conectividade,Lentidão Wifi
+Senha bloqueada,Errei a senha 3 vezes e bloqueou,niltonrdonascimento@gmail.com,High,Alto,Phone Call,Acessos Desafio,VPN,Reset de Senha

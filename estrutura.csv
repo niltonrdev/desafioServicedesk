@@ -1,0 +1,9 @@
+categoria,subcategoria,item,descricao_item,ativo
+Hardware Desafio,Computadores,Solicitar Notebook,Notebook padrão empresa,True
+Impressão Desafio,Impressoras,Troca de Toner,Substituição de consumível,True
+Software Desafio,Pacote Office,Instalar Excel,Licença Office 365,True
+Rede Desafio,Conectividade,Lentidão Wifi,Falha de sinal,True
+Acessos Desafio,VPN,Reset de Senha,Desbloqueio de conta,True
+
+
+
